@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Upgrade", "Upgrade\Upgrade.csproj", "{60CFC90D-73A8-4493-9306-03934C8D234A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenerateValues", "GenerateValues\GenerateValues.csproj", "{4ECDFABF-8FA8-4F8B-9E3E-41ECF9E81E4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreateFinalPDFReport", "CreateFinalPDFReport\CreateFinalPDFReport.csproj", "{D5B40647-40BC-4537-AE98-5462C0FFFDE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EvidenceGenerator", "EvidenceGenerator\EvidenceGenerator.csproj", "{8940D2A4-7AF8-46DB-B0F3-DFB6325DC3AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InitialScreenshot", "InitialScreenshot\InitialScreenshot.csproj", "{050C8A5E-2347-40F6-B9F0-794F8EBBA55F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScreenshotGenerator", "ScreenshotGenerator\ScreenshotGenerator.csproj", "{97F6326B-74DC-4914-BF9C-14241C44EA80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PostProcessing", "PostProcessing\PostProcessing.csproj", "{565F5BBA-4876-4A54-B2C6-3B017981DFE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60CFC90D-73A8-4493-9306-03934C8D234A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60CFC90D-73A8-4493-9306-03934C8D234A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60CFC90D-73A8-4493-9306-03934C8D234A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60CFC90D-73A8-4493-9306-03934C8D234A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4ECDFABF-8FA8-4F8B-9E3E-41ECF9E81E4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4ECDFABF-8FA8-4F8B-9E3E-41ECF9E81E4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4ECDFABF-8FA8-4F8B-9E3E-41ECF9E81E4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4ECDFABF-8FA8-4F8B-9E3E-41ECF9E81E4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5B40647-40BC-4537-AE98-5462C0FFFDE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5B40647-40BC-4537-AE98-5462C0FFFDE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5B40647-40BC-4537-AE98-5462C0FFFDE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5B40647-40BC-4537-AE98-5462C0FFFDE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8940D2A4-7AF8-46DB-B0F3-DFB6325DC3AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8940D2A4-7AF8-46DB-B0F3-DFB6325DC3AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8940D2A4-7AF8-46DB-B0F3-DFB6325DC3AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8940D2A4-7AF8-46DB-B0F3-DFB6325DC3AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{050C8A5E-2347-40F6-B9F0-794F8EBBA55F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{050C8A5E-2347-40F6-B9F0-794F8EBBA55F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{050C8A5E-2347-40F6-B9F0-794F8EBBA55F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{050C8A5E-2347-40F6-B9F0-794F8EBBA55F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97F6326B-74DC-4914-BF9C-14241C44EA80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97F6326B-74DC-4914-BF9C-14241C44EA80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97F6326B-74DC-4914-BF9C-14241C44EA80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97F6326B-74DC-4914-BF9C-14241C44EA80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{565F5BBA-4876-4A54-B2C6-3B017981DFE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{565F5BBA-4876-4A54-B2C6-3B017981DFE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{565F5BBA-4876-4A54-B2C6-3B017981DFE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{565F5BBA-4876-4A54-B2C6-3B017981DFE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {98FDA215-AE67-455B-94D0-E01E89442711}
+	EndGlobalSection
+EndGlobal

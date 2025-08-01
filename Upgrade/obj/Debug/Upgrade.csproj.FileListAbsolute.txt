@@ -1,0 +1,16 @@
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\Upgrade.dll
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\Upgrade.pdb
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\obj\Debug\Upgrade.csproj.AssemblyReference.cache
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\obj\Debug\Upgrade.csproj.CoreCompileInputs.cache
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\obj\Debug\Upgrade.dll
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\obj\Debug\Upgrade.pdb
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\ReadMe.txt
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\SystemParameters.cs
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\FileComparison.csv
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\FolderComparison.csv
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\ManualUpgrade.bat
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\Parameters.ini
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\Philips.Nexus.Scripts.msi
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\Philips.Nexus.TestFramework.msi
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\UpgradeComparison.bat
+C:\Users\320172702\OneDrive - Philips\Desktop\Upgrade\Upgrade\Upgrade\bin\Debug\UpgradeFilesPrepare.bat
